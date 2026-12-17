@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Mithun Raj</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span id="brandName">Mithun Raj</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="interface/about.html">About</a><a href="interface/resume.html">Resume</a><a href="interface/biodata.html">Bio-data</a></nav>
+    <div class="header-actions"><button class="icon-button" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">☼</button></div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE TO LEARN &amp; BUILD</div>
+        <p class="hello" id="greeting">Hello</p>
+        <p class="welcome">Welcome to my portfolio</p>
+        <h1 >Hi, I am Mithun Raj<span class="accent-dot">.</span></h1>
+        <div class="role-line"><span id="displayRole">Computer Science Student</span><span class="typing-caret"></span></div>
+        <p class="hero-intro" id="displayIntro"></p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="interface/resume.html">View my resume <span>↗</span></a>
+          <a class="button button-outline" href="interface/biodata.html">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>⌖ <span id="displayLocation"></span></span><span class="meta-divider"></span><span>Portfolio · 2026</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-frame">
+    <img id="profileImage" alt="Profile portrait">
+    <div class="avatar-placeholder" id="avatarPlaceholder"></div>
+</div>
+        <div class="floating-chip chip-top"><span>✦</span> Always learning</div>
+        <div class="floating-chip chip-bottom"><span class="chip-dot"></span> Building things</div>
+        <div class="visual-caption">A little creativity.<br><strong>A lot of curiosity.</strong></div>
+      </div>
+    </section>
+
+    <section class="quick-section">
+      <div class="section-heading"><div><p class="eyebrow">AT A GLANCE</p><h2>What I'm up to</h2></div></div>
+      <div class="interest-grid">
+
+  <article class="interest-card">
+    <span class="interest-icon">🎓</span>
+    <h3>Current Education</h3>
+    <div id="homeEducation"></div>
+    <a class="card-link" href="interface/resume.html">All education ↗</a>
+  </article>
+
+  <article class="interest-card">
+    <span class="interest-icon">🛠</span>
+    <h3>Skills in Progress</h3>
+    <ul class="chips">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </article>
+
+  <article class="interest-card">
+    <span class="interest-icon">🚀</span>
+    <h3>Current project</h3>
+    <div id="homeProject"></div>
+    <a class="card-link"
+   id="homeProjectLink"
+   href="#"
+   target="_blank"
+   rel="noopener">
+   Project details ↗
+</a><br>
+<a class="card-link" id="homeProject" href="interface/resume.html" target="_blank" rel="noopener">All Projects ↗</a>
+  </article>
+
+</div>
+    </section>
+
+    <footer class="site-footer"><span>© <span id="year"></span> <span id="footerName">Mithun Raj</span></span><span>Designed with curiosity <span class="footer-heart">♥</span></span></footer>
+  </main>
+
+  <script src="data/data-manager.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
